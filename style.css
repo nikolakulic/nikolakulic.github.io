@@ -617,3 +617,6 @@ html:has(.project){background:var(--cream)}
 @media(min-width:60rem) and (max-height:1066px){.home .about{--u:clamp(.62px,(100svh - 6.9rem)/962,1px);--gap:calc(24*var(--u));padding:5.3rem max(var(--gut),50% - 650*var(--u)) 1.6rem}
 .about .hello{gap:calc(64*var(--u))}.about h2{font-size:calc(72*var(--u))}.about .big{font-size:max(1.3rem,33*var(--u));margin-top:calc(14*var(--u))}.about p:not(.big){font-size:max(.97rem,19*var(--u));line-height:1.42;margin-top:calc(14*var(--u))}
 .about .me{gap:calc(38*var(--u))}.about .off{padding-top:calc(38*var(--u))}.about .off h3{font-size:max(1.45rem,36*var(--u))}.about .off ul{margin-top:calc(20*var(--u));gap:.45rem}.about .off li{padding:max(.32rem,8*var(--u)) max(.8rem,17*var(--u));font-size:max(.9rem,16*var(--u))}}
+
+/* Nik's logo, "shared stem", beside the contact links */
+.reachbar .mark{display:flex;align-items:center}.reachbar .mark svg{width:auto;height:1.15rem}.reachbar .mark path{fill:currentColor;stroke:none}.reachbar .mark path+path{fill:#b8862f}.home:not(.moved) .reachbar .mark path+path{fill:#c9973d}
