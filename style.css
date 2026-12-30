@@ -620,3 +620,6 @@ html:has(.project){background:var(--cream)}
 
 /* Nik's logo, "shared stem", beside the contact links */
 .reachbar .mark{display:flex;align-items:center}.reachbar .mark svg{width:auto;height:1.15rem}.reachbar .mark path{fill:currentColor;stroke:none}.reachbar .mark path+path{fill:#b8862f}.home:not(.moved) .reachbar .mark path+path{fill:#c9973d}
+
+/* how long, in grey under the bold line (Nik, Dec 29) */
+.lab .tells .long{margin-top:.75rem;color:var(--mild)}
