@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en-CA"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-/zYDpCbnVgj76QMXw5tiJ7dU8scV3/mSYc1cLXoYUiE='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' data: blob:; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Codename Tightrope</title><link rel="canonical" href="https://nikolakulic.github.io/"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><link rel="preload" href="tightrope.json" as="fetch" crossorigin><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="../project.css"></head>
+<body class="is-tightrope">
+<main>
+<section class="hero"><canvas aria-hidden="true"></canvas><div class="wide"><h1>Codename Tightrope</h1><p>Self-balancing inverted pendulum</p><p class="credit">I led a team of six.</p></div><img src="img/rig.webp" width="2000" height="1317" alt="An arm standing upright on a cart that slides along a rail" loading="lazy"></section>
+
+<section class="alt see" id="see"><h2 class="rise">See it work.</h2>
+<ul class="cards">
+<li class="broad"><video class="whole" muted playsinline preload="none" poster="video/balance.webp" aria-label="A screwdriver pushes the arm, and the cart moves back and forth until it stands again"><source src="video/balance.mp4" type="video/mp4"></video><p>Push it, and it finds its balance again.</p></li>
+<li><img src="img/closeup.webp" alt="Close-up of the cart: the black encoder, its shaft and the belt" loading="lazy"><p>The encoder reads the arm’s angle.</p></li>
+<li><img src="img/above.webp" alt="The arm leaning on its free pivot, seen from above" loading="lazy"><p>Only the cart keeps it up.</p></li>
+<li class="broad"><img src="img/pendulum-5.webp" alt="The finished rig with its arm upright, wired to the electronics box" loading="lazy"><p>Built, wired and standing.</p></li>
+</ul>
+<div class="dock"><div class="pill"><div class="dots"><button type="button" aria-label="Picture 1 of 4"></button><button type="button" aria-label="Picture 2 of 4"></button><button type="button" aria-label="Picture 3 of 4"></button><button type="button" aria-label="Picture 4 of 4"></button></div></div><button type="button" class="play" data-now="play" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p1" d="M8 5.2v13.6a.9.9 0 0 0 1.4.7l10-6.8a.9.9 0 0 0 0-1.4l-10-6.8a.9.9 0 0 0-1.4.7z"/><path class="p2" d="M7.5 5h3v14h-3zM13.5 5h3v14h-3z"/><path class="p3" d="M12 5a7 7 0 1 0 6.7 5h-2.2A5 5 0 1 1 12 7v3l5-4-5-4z"/></svg></button></div>
+</section>
+
+<section class="fact"><h2 class="rise">One sensor keeps it standing.</h2><p class="lead rise">The arm swings freely, so it always wants to fall. An encoder reads its angle, and <b>the cart moves to stay under it.</b></p>
+<div class="spot"><div class="points pop"><dl><div data-to=".5195,.515"><dt>1</dt><dd>encoder reads the arm’s angle</dd></div><div data-to=".745,.594"><dt>0.5 m</dt><dd>of belt-driven rail</dd></div><div data-to=".69,.735"><dt>PID</dt><dd>control, tuned on an Arduino</dd></div></dl><img src="img/rig.webp" width="2000" height="1317" alt="The rig: a rail between two stands, the cart with its arm, the motor and the open electronics box"><svg aria-hidden="true"></svg></div></div></section>
+
+<section class="alt model" id="model"><div class="wide rise"><h2>Go on, push it.</h2></div>
+<div class="viewer"><canvas aria-label="3D model of the rig, balancing. Use the buttons below to push it."></canvas>
+<div class="trace" aria-hidden="true"><p>Arm angle</p><canvas></canvas></div><p class="hint" aria-hidden="true">Click anywhere on the pendulum to push it</p>
+<div class="keys"><p class="note" aria-live="polite">PID on. It holds.</p><div><button type="button" aria-label="Push the arm to the right"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5.5-5.5L18 12l-5.5 5.5"/></svg>Push</button><button type="button" aria-label="Push the arm to the left">Push<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6m5.5-5.5L6 12l5.5 5.5"/></svg></button><button type="button" class="power">Turn PID off</button></div></div></div></section>
+
+<section class="learn wide"><div class="rise"><h3>What I learned</h3><p>Mechanical design decides how tunable a system is. Poorly fitted hardware adds non-linearity no single gain set can fix.</p><h3>What’s next</h3><p>Sensor-noise filtering, longer rails and cart-position sensing.</p></div><figure class="rise"><img src="img/next-pendulum.svg" width="620" height="420" alt="Hand sketch of a longer pendulum rig with a strip that reads where the cart is, and a filtered signal" loading="lazy"><figcaption>Concept sketch</figcaption></figure></section>
+
+<section class="specs"><div class="wide"><h2>Tech specs</h2><dl><div><dt>Role</dt><dd>Team lead, 6 people</dd></div><div><dt>Rail</dt><dd>0.5 m, belt-driven</dd></div><div><dt>Sensing</dt><dd>One rotary encoder</dd></div><div><dt>Control</dt><dd>PID on Arduino</dd></div><div><dt>Motor</dt><dd>Geared DC motor</dd></div></dl><p class="fine">The 3D model is the team’s SolidWorks assembly. The model you can push is a simulation, slowed down to be easy to follow. It also brings the cart back to the middle, which the real rig can’t do until it can sense the cart’s position.</p></div></section>
+</main><script type="module" src="page.js"></script><footer class="contact">
+<h2>Let’s build something.</h2>
+<p class="motto">I deal with the complexity, so the results feel simple.</p>
+<ul><li><a href="mailto:nikola.kulic@outlook.com">nikola.kulic@outlook.com</a></li><li><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/nikola-kulic">LinkedIn</a></li><li><a target="_blank" rel="noopener" href="https://drive.google.com/file/d/1sRW-WVcoo5eRAiiV5UenGm8XGOzmWpFM/view?usp=sharing">Resume (PDF)</a></li><li><a target="_blank" rel="noopener" href="https://drive.google.com/file/d/1XVhx_Lns83rVXLvXSw7w1G0LF86ttsNn/view?usp=sharing">Portfolio (PDF)</a></li></ul>
+</footer><script>window.PAGES={"": ["pendulum", "Codename Tightrope", "aortic-valve", "Codename Lifeblood"]}</script><script src="../project.js"></script></body></html>

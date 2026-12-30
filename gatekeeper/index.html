@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en-CA"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-UCuH6fQlm4+hdDbEdMuceNRQy8MPSFk5cYLqam2z6Us='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' data: blob:; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Codename Gatekeeper</title><link rel="canonical" href="https://nikolakulic.github.io/"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><link rel="preload" href="img/opening.webp" as="image"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="../project.css"></head>
+<body class="is-gatekeeper">
+<main>
+<section class="hero"><h1 class="unseen">Codename Gatekeeper, smartphone-controlled door lock</h1><img src="img/door.webp" width="3840" height="2160" alt="The black lock on a door, its steel handle turned to locked. The door reads: Codename Gatekeeper, Smartphone-controlled door lock"><video muted playsinline preload="auto" poster="img/opening.webp" aria-hidden="true"><source src="video/opening-phone.mp4" type="video/mp4" media="(max-width:47.99rem),(hover:none) and (max-width:60rem)"><source src="video/opening.mp4" type="video/mp4"></video></section>
+<p class="credit">Individual project.</p>
+
+<section class="alt see" id="see"><h2 class="rise">See it work.</h2>
+<ul class="cards">
+<li><img src="img/room.webp" alt="The lock set partly into an open door, with its bolt coming out of the door’s edge" style="object-position:42% 100%"></li>
+<li><video muted loop playsinline preload="none" poster="video/phone.webp" aria-label="A finger taps the phone app, the lock turns, and the app follows"><source src="video/phone.mp4" type="video/mp4"></video><p>Lock it from your phone.</p></li>
+<li><img src="img/gatekeeper-2.webp" alt="The lock opened up, with gears, wiring and an Arduino packed inside" loading="lazy"><p>Every millimetre has a job.</p></li>
+<li><img src="img/finished.webp" alt="The finished black lock on a workbench, bolt out" loading="lazy"><p>Built, wired and locked.</p></li>
+<li><video muted loop playsinline preload="none" poster="video/hand.webp" aria-label="A hand turns the lock’s handle while the phone app follows"><source src="video/hand.mp4" type="video/mp4"></video><p>Or turn it by hand. The app keeps up.</p></li>
+</ul>
+<div class="dock"><div class="pill"><div class="dots"><button type="button" aria-label="Picture 1 of 5"></button><button type="button" aria-label="Picture 2 of 5"></button><button type="button" aria-label="Picture 3 of 5"></button><button type="button" aria-label="Picture 4 of 5"></button><button type="button" aria-label="Picture 5 of 5"></button></div></div><button type="button" class="play" data-now="play" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p1" d="M8 5.2v13.6a.9.9 0 0 0 1.4.7l10-6.8a.9.9 0 0 0 0-1.4l-10-6.8a.9.9 0 0 0-1.4.7z"/><path class="p2" d="M7.5 5h3v14h-3zM13.5 5h3v14h-3z"/><path class="p3" d="M12 5a7 7 0 1 0 6.7 5h-2.2A5 5 0 1 1 12 7v3l5-4-5-4z"/></svg></button></div>
+</section>
+
+<section class="fact"><h2 class="rise">No more “did I lock it?”</h2><p class="lead rise">A flange under one gear swings past a laser distance sensor. The reading changes abruptly, and that ensures <b>the app always knows the lock’s state.</b></p>
+<div class="spot"><div class="points pop"><dl><div data-to=".43,.532"><dt>90°</dt><dd>from unlocked to locked</dd></div><div data-to=".351,.785"><dt>1 laser</dt><dd>reads the true lock state</dd></div><div data-to=".645,.506"><dt>2:1</dt><dd>bevel pair, rack and pinion</dd></div></dl><img class="pour" src="img/turn-first.webp" data-play="img/turn.webp" width="912" height="935" alt="The lock without its cover: the handle turns and the bolt slides out"><svg aria-hidden="true"></svg></div></div></section>
+
+<section class="alt model" id="model"><div class="wide rise"><p class="kicker">Built from my CAD</p><h2>Take a closer look.</h2></div>
+<div class="viewer"><canvas tabindex="0" aria-label="3D model of the lock. Drag to turn it."></canvas>
+<div class="step"><button type="button" aria-label="Previous part"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button><button type="button" aria-label="Next part"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>
+<ul class="menu">
+<li data-view="handle"><button type="button"><i></i>Handle</button><div class="more"><p><b>Handle.</b> It always turns freely by hand, 90° from locked to unlocked.</p></div></li>
+<li data-view="gears"><button type="button"><i></i>Geartrain</button><div class="more"><p><b>Geartrain.</b> A bevel pair, then a rack and pinion. 2:1 overall.</p></div></li>
+<li data-view="motor"><button type="button"><i></i>Motor</button><div class="more"><p><b>Motor.</b> A backdrivable DC motor moves the same bolt, so the handle never fights you.</p></div></li>
+<li data-view="sensor"><button type="button"><i></i>Lock state</button><div class="more"><p><b>Lock state.</b> One laser distance sensor. When the reading jumps, the app knows the door is really locked.</p></div></li>
+<li data-view="power"><button type="button"><i></i>Electronics</button><div class="more"><p><b>Electronics.</b> An Arduino and a motor driver, for now. An ESP32, a servo and AA batteries come next.</p></div></li>
+</ul>
+<button type="button" class="shut" aria-label="Back to the whole lock" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6.5 6.5 11 11m0-11-11 11"/></svg></button><p class="hint" aria-hidden="true">Drag to turn it</p></div></section>
+
+<section class="hook"><div class="hold"><canvas aria-hidden="true"></canvas><div class="shade"></div><div class="title"><p class="kicker">The geartrain</p><h2>Two ways to lock.</h2></div><div class="wide"><div class="tell"><h2>By hand or by phone.</h2><p class="lead">The handle and the motor drive the same gears, and the same bolt. <b>It’s controlled by app or by hand</b>, all while resisting being forced open.</p></div></div></div></section>
+
+<section class="learn wide"><div class="rise"><h3>What I learned</h3><p>Space is at a premium, so tolerances and fits decide whether a compact product assembles easily and reliably.</p><h3>What’s next</h3><p>A servo to remove the H-bridge, an ESP32 in place of the Uno, and AA batteries for longer life.</p></div><figure class="rise"><img src="img/next-gatekeeper.svg" width="620" height="420" alt="Hand sketch of the next version, with a servo, one ESP32 and AA batteries" loading="lazy"><figcaption>Concept sketch</figcaption></figure></section>
+
+<section class="specs"><div class="wide"><h2>Tech specs</h2><dl><div><dt>Role</dt><dd>Individual project</dd></div><div><dt>Throw</dt><dd>90° from locked to unlocked</dd></div><div><dt>Geartrain</dt><dd>2:1, bevel pair with rack and pinion</dd></div><div><dt>Lock state</dt><dd>Read by one laser distance sensor</dd></div></dl><p class="fine">The opening is rendered from my CAD. The room picture is my CAD, rendered into a stock photo. The electronics in the 3D model come from part libraries, and these exact models were used in my prototype.</p></div></section>
+</main><script type="module" src="page.js"></script><footer class="contact">
+<h2>Let’s build something.</h2>
+<p class="motto">I deal with the complexity, so the results feel simple.</p>
+<ul><li><a href="mailto:nikola.kulic@outlook.com">nikola.kulic@outlook.com</a></li><li><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/nikola-kulic">LinkedIn</a></li><li><a target="_blank" rel="noopener" href="https://drive.google.com/file/d/1sRW-WVcoo5eRAiiV5UenGm8XGOzmWpFM/view?usp=sharing">Resume (PDF)</a></li><li><a target="_blank" rel="noopener" href="https://drive.google.com/file/d/1XVhx_Lns83rVXLvXSw7w1G0LF86ttsNn/view?usp=sharing">Portfolio (PDF)</a></li></ul>
+</footer><script>window.PAGES={"": ["gatekeeper", "Codename Gatekeeper", "dietrich", "Codename Dietrich"]}</script><script src="../project.js"></script></body></html>

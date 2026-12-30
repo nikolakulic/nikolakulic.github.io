@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en-CA"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-Onozfz6IyPQvBYVnXac2+IgEnVkRsTH56VSUp5BEHR8='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' data: blob:; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Codename Dietrich</title><link rel="canonical" href="https://nikolakulic.github.io/"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><link rel="preload" href="img/opening.webp" as="image"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="../project.css"></head>
+<body class="is-dietrich">
+<main>
+<section class="hero"><h1 class="unseen">Codename Dietrich, automatic dog feeder</h1><img src="img/wall.webp" width="3840" height="2160" alt="A tall black dog feeder and its full steel bowl beside a sunny wall. The wall reads: Codename Dietrich, Automatic dog feeder"><video muted playsinline preload="auto" poster="img/opening.webp" aria-hidden="true"><source src="video/opening-phone.mp4" type="video/mp4" media="(max-width:47.99rem),(hover:none) and (max-width:60rem)"><source src="video/opening.mp4" type="video/mp4"></video></section>
+<p class="credit">Individual project. In daily use at home.</p>
+
+
+<section class="alt see" id="see"><h2 class="rise">See it work.</h2>
+<ul class="cards">
+<li><img src="img/dietrich-room.webp" alt="The feeder on a sunny wooden floor beside a potted plant" style="object-position:78% 60%"></li>
+<li><video muted loop playsinline preload="none" poster="video/cycler.webp" aria-label="The kibble cycler turning"><source src="video/cycler.mp4" type="video/mp4"></video><p>One cup per portion, into any bowl.</p></li>
+<li><img src="img/dietrich-2.webp" alt="The rotating kibble cycler, gears, servo and wiring seen from above" loading="lazy"><p>Every part placed on purpose.</p></li>
+<li><img src="img/finished.webp" alt="The finished black feeder on a workbench" loading="lazy"><p>Built, wired and ready to feed.</p></li>
+<li><video muted loop playsinline preload="none" poster="video/dietrich-schedule.webp" aria-label="A hand setting the feeding schedule on the small screen"><source src="video/dietrich-schedule.mp4" type="video/mp4"></video><p>Up to three feeds a day, set on the feeder itself.</p></li>
+</ul>
+<div class="dock"><div class="pill"><div class="dots"><button type="button" aria-label="Picture 1 of 5"></button><button type="button" aria-label="Picture 2 of 5"></button><button type="button" aria-label="Picture 3 of 5"></button><button type="button" aria-label="Picture 4 of 5"></button><button type="button" aria-label="Picture 5 of 5"></button></div></div><button type="button" class="play" data-now="play" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p1" d="M8 5.2v13.6a.9.9 0 0 0 1.4.7l10-6.8a.9.9 0 0 0 0-1.4l-10-6.8a.9.9 0 0 0-1.4.7z"/><path class="p2" d="M7.5 5h3v14h-3zM13.5 5h3v14h-3z"/><path class="p3" d="M12 5a7 7 0 1 0 6.7 5h-2.2A5 5 0 1 1 12 7v3l5-4-5-4z"/></svg></button></div>
+</section>
+
+<section class="fact"><h2 class="rise">Fills the bowl on schedule.</h2><p class="lead rise">An ESP32 drives an original servo-powered kibble cycler. The feeding times are set with an LCD and three buttons. <b>The schedule even survives a power outage.</b></p>
+<div class="spot"><div class="points pop"><dl><div data-to=".13,.2"><dt>11 L</dt><dd>food-safe printed hopper</dd></div><div data-to=".185,.572"><dt>3 feeds</dt><dd>a day, at the times you set</dd></div><div data-to=".62,.9"><dt>1 cup</dt><dd>per portion</dd></div></dl><img class="pour" src="img/pour-first.webp" data-play="img/pour.webp" width="1050" height="1560" alt="Kibble pouring from the chute until the steel bowl is full"><svg aria-hidden="true"></svg></div></div></section>
+
+<section class="alt model" id="model"><div class="wide rise"><p class="kicker">Built from my CAD</p><h2>Take a closer look.</h2></div>
+<div class="viewer"><canvas tabindex="0" aria-label="3D model of the feeder. Drag to turn it."></canvas>
+<div class="step"><button type="button" aria-label="Previous part"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button><button type="button" aria-label="Next part"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>
+<ul class="menu">
+<li data-view="hopper"><button type="button"><i></i>Hopper</button><div class="more"><p><b>Hopper.</b> Holds 11 L, printed food-safe. Four magnets, one in each corner, hold the lid in place.</p></div></li>
+<li data-view="cycler"><button type="button"><i></i>Kibble cycler</button><div class="more"><p><b>Kibble cycler.</b> My own design. Every portion it drops is one cup.</p></div></li>
+<li data-view="drive"><button type="button"><i></i>Drive</button><div class="more"><p><b>Drive.</b> One servo swings the cycler 180 degrees back and forth through a bevel pair and a train of helical gears.</p></div></li>
+<li data-view="controls"><button type="button"><i></i>Controls</button><div class="more"><p><b>Controls.</b> Up to three feeds a day, set on the device itself.</p></div></li>
+<li data-view="chute"><button type="button"><i></i>Chute</button><div class="more"><p><b>Chute.</b> The kibble slides out into any bowl you already have.</p></div></li>
+</ul>
+<button type="button" class="shut" aria-label="Back to the whole feeder" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6.5 6.5 11 11m0-11-11 11"/></svg></button><p class="hint" aria-hidden="true">Drag to turn it</p></div></section>
+
+<section class="hook"><div class="hold"><canvas aria-hidden="true"></canvas><div class="shade"></div><div class="title"><p class="kicker">The kibble cycler</p><h2>Portion control.</h2></div><div class="wide"><div class="tell"><h2>Half a turn. One full cup.</h2><p class="lead">The cycler swings 180 degrees and drops one cup at a time. A single servo drives it through a bevel pair and a train of helical gears.</p></div></div></div></section>
+
+<section class="learn wide"><div class="rise"><h3>What I learned</h3><p>Hardware integration is its own game, and the mechanical design is where you win it.</p><h3>What’s next</h3><p>A bowl-presence sensor, so a missing bowl never means kibble on the floor. The CAD already has a place for it.</p></div><figure class="rise"><img src="img/next-dietrich.svg" width="620" height="420" alt="Hand sketch: with a bowl in place it dispenses, and with no bowl the chute stays shut" loading="lazy"><figcaption>Concept sketch</figcaption></figure></section>
+
+<section class="specs"><div class="wide"><h2>Tech specs</h2><dl><div><dt>Role</dt><dd>Individual project</dd></div><div><dt>Storage</dt><dd>11 L, food-safe printed</dd></div><div><dt>Schedule</dt><dd>3 feeds a day, up to 3 portions each</dd></div><div><dt>Portion</dt><dd>1 cup, into any bowl</dd></div></dl><p class="fine">The room picture is my CAD, rendered into a stock photo.</p></div></section>
+</main><script type="module" src="page.js"></script><footer class="contact">
+<h2>Let’s build something.</h2>
+<p class="motto">I deal with the complexity, so the results feel simple.</p>
+<ul><li><a href="mailto:nikola.kulic@outlook.com">nikola.kulic@outlook.com</a></li><li><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/nikola-kulic">LinkedIn</a></li><li><a target="_blank" rel="noopener" href="https://drive.google.com/file/d/1sRW-WVcoo5eRAiiV5UenGm8XGOzmWpFM/view?usp=sharing">Resume (PDF)</a></li><li><a target="_blank" rel="noopener" href="https://drive.google.com/file/d/1XVhx_Lns83rVXLvXSw7w1G0LF86ttsNn/view?usp=sharing">Portfolio (PDF)</a></li></ul>
+</footer><script>window.PAGES={"": ["dietrich", "Codename Dietrich", "twilight", "Codename Twilight"]}</script><script src="../project.js"></script></body></html>

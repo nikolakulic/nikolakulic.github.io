@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en-CA"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-YbsYfId3QQ+Xet9eoqP+M5E62mtTtl9sYb+/A5yv41A='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' data: blob:; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>NASA Space Apps Rover</title><link rel="canonical" href="https://nikolakulic.github.io/"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><link rel="preload" href="img/resolve.webp" as="image"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="../project.css"></head>
+<body class="is-rover">
+<main>
+<section class="hero"><canvas aria-hidden="true"></canvas><div class="wide"><h1>NASA Space Apps Rover</h1><p>It’s completely automatic</p><p class="credit">1st place, NASA Space Apps Ottawa. I did mechanical and electrical design in a team of five.</p></div><img src="img/resolve.webp" width="999" height="713" alt="Our cardboard rover, Resolve, from the front, with its paper solar panels folded"></section>
+
+<section class="alt see" id="see"><h2 class="rise">See it work.</h2>
+<ul class="cards">
+<li class="broad"><video class="whole" muted playsinline preload="none" poster="video/resolve.webp" aria-label="After the storm, the solar panels fold open"><source src="video/resolve.mp4" type="video/mp4"></video><p>The panels open automatically after the storm is complete.</p></li>
+<li><img src="img/fold-shut.webp" alt="Our cardboard fold prototype, folded up small" loading="lazy"><p>Our fold prototype, shut.</p></li>
+<li><img src="img/fold-open.webp" alt="The same prototype pulled open into a wide flat sheet" loading="lazy"><p>One pull, and it’s open.</p></li>
+<li><img src="img/resolve-3.webp" alt="Resolve from the side, with the panel arm and wiring visible" loading="lazy"><p>Folded up to fit its lander.</p></li>
+<li><img src="img/resolve-4.webp" alt="The panels fully open after leaving the lander" loading="lazy"><p>Out of the lander, panels open.</p></li>
+</ul>
+<div class="dock"><div class="pill"><div class="dots"></div></div><button type="button" class="play" data-now="play" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p1" d="M8 5.2v13.6a.9.9 0 0 0 1.4.7l10-6.8a.9.9 0 0 0 0-1.4l-10-6.8a.9.9 0 0 0-1.4.7z"/><path class="p2" d="M7.5 5h3v14h-3zM13.5 5h3v14h-3z"/><path class="p3" d="M12 5a7 7 0 1 0 6.7 5h-2.2A5 5 0 1 1 12 7v3l5-4-5-4z"/></svg></button></div>
+</section>
+
+<section class="fact"><h2 class="rise">Cleverly constructed from just a kit.</h2><p class="lead rise">Cardboard, tape, popsicle sticks, dowels and servos.<br><b>Folded up, it has to fit in the prescribed 180 × 180 × 170 mm lander.</b></p>
+<div class="spot"><div class="points pop"><dl><div data-to=".6,.2"><dt>Miura</dt><dd>a fold that opens in one motion</dd></div><div data-to=".07,.455"><dt>Servo</dt><dd>opens and shuts the panels, my mechanism</dd></div><div data-to=".68,.83"><dt>170 mm</dt><dd>square, folded up</dd></div></dl><img src="img/side.webp" width="1081" height="819" alt="Resolve from the side: the folded paper panels, the popsicle-stick arm and the taped cardboard body"><svg aria-hidden="true"></svg></div></div></section>
+
+<section class="alt model" id="model"><div class="wide rise"><h2>Send a storm.</h2></div>
+<div class="viewer"><canvas aria-label="3D drawing of the rover. Drag to turn it. The five steps beside it can be played one by one, and the button sends or stops a sandstorm."></canvas><canvas class="haze" aria-hidden="true"></canvas><i class="sun" aria-hidden="true"></i>
+<ol class="steps"><li><button type="button">Open the lander</button><p>An infrared sensor sees the door open.</p></li><li><button type="button">Leave the lander</button><p>It drives out by itself.</p></li><li><button type="button">Deploy the solar panels</button><p>Two servos pull opposite corners of the fold.</p></li><li><button type="button">Sense the storm</button><p>The light dims, so the panels close.</p></li><li><button type="button">Redeploy and clear debris</button><p>The light is back. It opens up and rocks the sand off.</p></li></ol><p class="hint" aria-hidden="true">Drag to turn it</p>
+<div class="keys"><div><button type="button" class="power">Send a storm</button></div></div></div></section>
+
+<section class="learn wide"><div class="rise"><h3>What I learned</h3><p>In several trials the panels opened but would not close. Setting every crease first is what guides the fold shut.</p><h3>What’s next</h3><p>Composite panels with real hinges, tested for jams and wear with simulated Martian dust.</p></div><figure class="rise"><img src="img/next-mars-rover.svg" width="620" height="420" alt="Hand sketch of the rover with stiff hinged solar panels in blowing dust" loading="lazy"><figcaption>Concept sketch</figcaption></figure></section>
+
+<section class="specs"><div class="wide"><h2>Tech specs</h2><dl><div><dt>Role</dt><dd>Mechanical and electrical design, 5 people</dd></div><div><dt>Result</dt><dd>1st place, NASA Space Apps Ottawa</dd></div><div><dt>Stowed size</dt><dd>170 × 170 × 150 mm</dd></div><div><dt>Lander</dt><dd>180 × 180 × 170 mm</dd></div><div><dt>Autonomy</dt><dd>4 phases, zero operator input</dd></div><div><dt>Sensing</dt><dd>Infrared for the lander door, photoresistors for the storm</dd></div></dl><p class="fine">The photos and the video show the rover we built. There is no CAD of it, so the one you can send a storm at is drawn after the photos.</p></div></section>
+</main><script type="module" src="page.js"></script><footer class="contact">
+<h2>Let’s build something.</h2>
+<p class="motto">I deal with the complexity, so the results feel simple.</p>
+<ul><li><a href="mailto:nikola.kulic@outlook.com">nikola.kulic@outlook.com</a></li><li><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/nikola-kulic">LinkedIn</a></li><li><a target="_blank" rel="noopener" href="https://drive.google.com/file/d/1sRW-WVcoo5eRAiiV5UenGm8XGOzmWpFM/view?usp=sharing">Resume (PDF)</a></li><li><a target="_blank" rel="noopener" href="https://drive.google.com/file/d/1XVhx_Lns83rVXLvXSw7w1G0LF86ttsNn/view?usp=sharing">Portfolio (PDF)</a></li></ul>
+</footer><script>window.PAGES={"": ["mars-rover", "NASA Space Apps Rover", "colosseum-rover", "Colosseum RC Rover"]}</script><script src="../project.js"></script></body></html>

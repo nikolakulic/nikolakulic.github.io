@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en-CA"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-foekUYsRGIdtvdbz1F1CAmhrTYMOoewFuHzvW+aafLE='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' data: blob:; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Codename Twilight</title><link rel="canonical" href="https://nikolakulic.github.io/"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><link rel="preload" href="img/opening.webp" as="image"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="../project.css"></head>
+<body class="is-twilight">
+<main>
+<section class="hero"><h1 class="unseen">Codename Twilight, AI camera-controlled light</h1><img src="img/wall.webp" width="1920" height="1080" alt="The flat black switch on a warm, lit wall. The wall reads: Codename Twilight, AI camera-controlled light"><video muted playsinline preload="auto" poster="img/opening.webp" aria-hidden="true"><source src="video/opening-phone.mp4" type="video/mp4" media="(max-width:47.99rem),(hover:none) and (max-width:60rem)"><source src="video/opening.mp4" type="video/mp4"></video></section>
+<p class="credit">Individual project.</p>
+
+<section class="alt see" id="see"><h2 class="rise">See it work.</h2>
+<ul class="cards">
+<li class="room"><img src="img/room.webp" alt="The light switch on the wall of a long hallway, its camera looking down the length of it"></li>
+<li><video class="whole" muted playsinline preload="none" poster="video/wave.webp" aria-label="Someone steps in front of the camera and the light comes on. They leave, and it turns itself off"><source src="video/wave.mp4" type="video/mp4"></video><p>Just walk in frame and everything’s already lit up.</p></li>
+<li><img src="img/twilight-2.webp" alt="A Raspberry Pi wired inside the switch housing" loading="lazy"><p>A whole computer, behind a light switch.</p></li>
+<li><img src="img/finished.webp" alt="The finished black switch on its placeholder wall, on the edge of a pool table" loading="lazy"><p>Built, wired and watching.</p></li>
+<li><video muted loop playsinline preload="none" poster="video/open.webp" aria-label="A hand lifts off a cover, showing the battery and the relay"><source src="video/open.mp4" type="video/mp4"></video><p>Everything else hides in the wall.</p></li>
+</ul>
+<div class="dock"><div class="pill"><div class="dots"><button type="button" aria-label="Picture 1 of 5"></button><button type="button" aria-label="Picture 2 of 5"></button><button type="button" aria-label="Picture 3 of 5"></button><button type="button" aria-label="Picture 4 of 5"></button><button type="button" aria-label="Picture 5 of 5"></button></div></div><button type="button" class="play" data-now="play" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p1" d="M8 5.2v13.6a.9.9 0 0 0 1.4.7l10-6.8a.9.9 0 0 0 0-1.4l-10-6.8a.9.9 0 0 0-1.4.7z"/><path class="p2" d="M7.5 5h3v14h-3zM13.5 5h3v14h-3z"/><path class="p3" d="M12 5a7 7 0 1 0 6.7 5h-2.2A5 5 0 1 1 12 7v3l5-4-5-4z"/></svg></button></div>
+</section>
+
+<section class="fact"><h2 class="rise">No more “who left the light on?”</h2><p class="lead rise">A small camera watches the room, and a local AI model looks for people in frame. Walk in and the light comes on. Leave, and <b>it turns itself off.</b></p>
+<div class="spot"><div class="points pop"><dl><div data-to=".291,.556"><dt>5 s</dt><dd>after you leave, lights off</dd></div><div data-to=".075,.24"><dt>120 V</dt><dd>AC capable, the Canadian standard</dd></div><div data-to=".72,.497"><dt>1</dt><dd>switch that still works by hand</dd></div></dl><img class="lamp" src="img/switch.webp" width="1150" height="1547" alt="The light switch, with its camera on the side and the box that sits inside the wall"><svg aria-hidden="true"></svg></div></div></section>
+
+<section class="alt model" id="model"><div class="wide rise"><p class="kicker">Built from my CAD</p><h2>Take a closer look.</h2></div>
+<div class="viewer"><canvas tabindex="0" aria-label="3D model of the light switch. Drag to turn it."></canvas>
+<div class="step"><button type="button" aria-label="Previous part"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button><button type="button" aria-label="Next part"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>
+<ul class="menu">
+<li data-view="features"><button type="button"><i></i>Physical features</button><div class="more"><p><b>Physical features.</b> The body is angled to give the camera the largest possible field of view. The switch still works by hand, and the electronics sit in a box behind the wall.</p></div></li>
+<li data-view="pi"><button type="button"><i></i>Raspberry Pi</button><div class="more"><p><b>Raspberry Pi.</b> It runs the AI model on the device itself.</p></div></li>
+<li data-view="relay"><button type="button"><i></i>Relay</button><div class="more"><p><b>Relay.</b> It switches the light and keeps the Pi isolated from line voltage.</p></div></li>
+<li data-view="power"><button type="button"><i></i>Power</button><div class="more"><p><b>Power.</b> A buck converter feeds the Pi. The 9V battery is only for this prototype.</p></div></li>
+</ul>
+<button type="button" class="shut" aria-label="Back to the whole switch" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6.5 6.5 11 11m0-11-11 11"/></svg></button><p class="hint" aria-hidden="true">Drag to turn it</p></div></section>
+
+<section class="hook"><div class="hold"><canvas aria-hidden="true"></canvas><div class="shade"></div><div class="title"><p class="kicker">The computer</p><h2>All in the switch.</h2></div><div class="wide"><div class="tell"><h2>Nothing in the cloud.</h2><p class="lead">The camera, the AI model and the switch all live in one box. <b>It’s all handled on the device.</b></p></div></div></div></section>
+
+<section class="learn wide"><div class="rise"><h3>What I learned</h3><p>Prove the electronics before committing to CAD. I learned it the hard way here and carried it into every project since.</p><h3>What’s next</h3><p>Mains power in place of the 9V battery, stepped down by a certified AC-DC module on a custom PCB with the relay, buck converter and microcontroller.</p></div><figure class="rise"><img src="img/next-twilight.svg" width="620" height="420" alt="Hand sketch of one custom circuit board that takes mains power and switches a light" loading="lazy"><figcaption>Concept sketch</figcaption></figure></section>
+
+<section class="specs"><div class="wide"><h2>Tech specs</h2><dl><div><dt>Role</dt><dd>Individual project</dd></div><div><dt>Lights off</dt><dd>5 seconds after the room empties</dd></div><div><dt>Cloud calls</dt><dd>None. The model runs on-device.</dd></div><div><dt>Mains power</dt><dd>120 V AC capable</dd></div><div><dt>Manual control</dt><dd>One physical switch</dd></div></dl><p class="fine">The opening is rendered from my CAD, in a made-up kitchen. In the prototype photos and videos, the black panel stands in for a real wall and the small light on top stands in for a house light. The hallway picture is my CAD, rendered into a stock photo.</p></div></section>
+</main><script type="module" src="page.js"></script><footer class="contact">
+<h2>Let’s build something.</h2>
+<p class="motto">I deal with the complexity, so the results feel simple.</p>
+<ul><li><a href="mailto:nikola.kulic@outlook.com">nikola.kulic@outlook.com</a></li><li><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/nikola-kulic">LinkedIn</a></li><li><a target="_blank" rel="noopener" href="https://drive.google.com/file/d/1sRW-WVcoo5eRAiiV5UenGm8XGOzmWpFM/view?usp=sharing">Resume (PDF)</a></li><li><a target="_blank" rel="noopener" href="https://drive.google.com/file/d/1XVhx_Lns83rVXLvXSw7w1G0LF86ttsNn/view?usp=sharing">Portfolio (PDF)</a></li></ul>
+</footer><script>window.PAGES={"": ["twilight", "Codename Twilight", "mantis", "Codename Mantis"]}</script><script src="../project.js"></script></body></html>
