@@ -612,3 +612,8 @@ html:has(.project){background:var(--cream)}
 /* the opening's two names stand clear of the phone's edges */
 .names{inset:0 5vw 1.6rem 4vw;font-size:min(27vw,15svh)}.names span{padding-right:.14em;margin-right:-.14em}
 .opening .title{bottom:4.6rem}.room .arrows{bottom:clamp(1.3rem,3.6svh,2.6rem)}.room .arrows button{width:3rem;height:3rem;padding:.8rem}}
+
+/* About me fits on one screen: in a window lower than a 27 inch one, everything in it shrinks with the height (Nik, Dec 29). --u is one pixel of the full size */
+@media(min-width:60rem) and (max-height:1066px){.home .about{--u:clamp(.62px,(100svh - 6.9rem)/962,1px);--gap:calc(24*var(--u));padding:5.3rem max(var(--gut),50% - 650*var(--u)) 1.6rem}
+.about .hello{gap:calc(64*var(--u))}.about h2{font-size:calc(72*var(--u))}.about .big{font-size:max(1.3rem,33*var(--u));margin-top:calc(14*var(--u))}.about p:not(.big){font-size:max(.97rem,19*var(--u));line-height:1.42;margin-top:calc(14*var(--u))}
+.about .me{gap:calc(38*var(--u))}.about .off{padding-top:calc(38*var(--u))}.about .off h3{font-size:max(1.45rem,36*var(--u))}.about .off ul{margin-top:calc(20*var(--u));gap:.45rem}.about .off li{padding:max(.32rem,8*var(--u)) max(.8rem,17*var(--u));font-size:max(.9rem,16*var(--u))}}
